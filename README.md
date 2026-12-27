@@ -1,20 +1,37 @@
-<h2 align="center">👋 Hi there, I'm Sergio</h2>
+<a href="https://sergiomarquez.dev/en/"><img src="./profile/sergio-marquez.png" width="100%" alt="Sergio Márquez · Backend &amp; AI Engineer"></a>
 
 <p align="center">
-  <b>Backend & AI Engineer</b> · I build AI agents and systems that make it to production.<br/>
-  Multi-agent assistants, RAG, voice and LLM pipelines on Google Cloud. Badajoz, Spain.
+  I build voice assistants and systems that extract and verify data from documents.<br/>
+  I work with Google Cloud, RAG and multi-agent systems in Badajoz, Spain.
 </p>
 
 <p align="center">
-  <a href="https://sergiomarquez.dev"><img alt="Portfolio" src="https://img.shields.io/badge/sergiomarquez.dev-111111.svg?logo=astro&logoColor=white"></a>
+  <a href="https://sergiomarquez.dev"><img alt="Portfolio" src="https://img.shields.io/badge/sergiomarquez.dev-2466eb.svg?logo=astro&logoColor=white"></a>
   <a href="https://blog.sergiomarquez.dev"><img alt="Blog" src="https://img.shields.io/badge/One%20dAIly%20Blog-FF5D01.svg?logo=rss&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/sergiomarquezp/"><img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2.svg?logo=linkedin-white&logoColor=white"></a>
   <a href="https://x.com/sergiomarquezp_"><img alt="X" src="https://img.shields.io/badge/@sergiomarquezp__-000000.svg?logo=x&logoColor=white"></a>
   <a href="https://www.youtube.com/@sergio_marquezp"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000.svg?logo=youtube&logoColor=white"></a>
 </p>
 
+<h2 align="center">Featured projects</h2>
+
+- **[One dAIly Blog](https://blog.sergiomarquez.dev/)** · I built a weekly publishing system that researches, drafts, fact-checks and illustrates technical articles. [How it works](https://blog.sergiomarquez.dev/editorial/)
+- **[Multimodal vector search](https://github.com/sergiomarquezdev/gemini-embeddings-2-mongo-demo)** · Search text, images, scanned PDFs, audio and video in one vector space with Vertex AI and MongoDB Atlas Local. [Example queries](https://github.com/sergiomarquezdev/gemini-embeddings-2-mongo-demo#smoke-checklist-pre-recording)
+- **[Short AI videos](https://www.youtube.com/shorts/sFigdUYhLtI)** · I code animations in Remotion and sync them with speech and captions, word by word. [More episodes in Spanish](https://www.youtube.com/@sergio_marquezp/shorts)
+- **[AceStream Docker Home](https://github.com/sergiomarquezdev/acestream-docker-home)** · A Docker image and a bilingual web player with a Windows launcher and manual setup for Linux and macOS. [Setup guide](https://github.com/sergiomarquezdev/acestream-docker-home#quick-start-on-windows-recommended)
+
+<h2 align="center">Other projects</h2>
+
+- **[Personal agent with Google ADK](https://github.com/sergiomarquezdev/adk-agent-personal)** · Routes questions to specialists that read my CV or search the blog.
+- **[One Bad Wire](https://sergiomarquezdev.itch.io/one-bad-wire)** · A data center is down at 3 a.m. Find the misplaced cable with a tone probe in this desktop puzzle game.
+- **[Pingufly](https://sergiomarquezdev.itch.io/pingufly)** · A one-button game built in Godot. Time the yeti’s swing and make the penguin skip across the ice.
+
+<p align="center"><a href="https://sergiomarquez.dev/en/#projects">View project screenshots</a> · <a href="https://sergiomarquez.dev/#projects">Ver en español</a></p>
+
+<h2 align="center">GitHub activity</h2>
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sergiomarquezdev&color=blueviolet"/>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=sergiomarquezdev&color=2466eb"/>
 </p>
 
 <p align="center">
@@ -34,23 +51,6 @@
     <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=sergiomarquezdev&theme=default&hide_border=true&background=FFFFFF00">
   </picture>
 </p>
-
-<h2 align="center">✨ Some projects</h2>
-
-- 📰 [One dAIly Blog](https://blog.sergiomarquez.dev) Autonomous blog: an AI pipeline researches, writes, illustrates and publishes a technical article every day.
-- 🤖 [Personal AI Agent](https://github.com/sergiomarquezdev/adk-agent-personal) Multi-agent system with Google ADK (orchestrator + specialists) that answers about my CV and searches my blog.
-- 🔎 [Multimodal Vector Search](https://github.com/sergiomarquezdev/gemini-embeddings-2-mongo-demo) Semantic search over text, images, PDFs, audio and video with `gemini-embedding-2` and MongoDB Atlas.
-- 🎙️ [YT Transcriber](https://github.com/sergiomarquezdev/yt-transcriber) CUDA-accelerated Whisper transcription with multi-provider AI summaries and social content generation.
-- 📺 [Acestream Docker Home](https://github.com/sergiomarquezdev/acestream-docker-home) One-click Acestream on Windows, Linux and macOS via Docker, with a bilingual web player.
-- 🔌 [One Bad Wire](https://sergiomarquezdev.itch.io/one-bad-wire) Godot puzzle game: fix the wiring of a telephone exchange before everything fails.
-- 🐧 [Pingufly](https://sergiomarquezdev.itch.io/pingufly) Launch a penguin as far as you can. Rebuilt in 3D with Godot and AI-generated models.
-- 🐧 [PinguFly 2D](https://github.com/sergiomarquezdev/pingufly-2d) The original 2D version, in plain JavaScript.
-- 🎬 [Short AI videos](https://www.youtube.com/@sergio_marquezp) Daily vertical videos explaining AI concepts, made by my own pipeline: script, voice, animation and captions.
-- ✋ [Pizarra Digital](https://github.com/sergiomarquezdev/pizarra-digital-python) Digital whiteboard controlled with hand gestures through the webcam.
-- 🐍 [Python Fundamentals](https://github.com/sergiomarquezdev/python-fundamentals) A practical Python guide in Spanish, from the basics to advanced topics.
-- 🌐 [sergiomarquez.dev](https://github.com/sergiomarquezdev/sergiomarquez-dev) My portfolio: bilingual, data-driven, built with Astro.
-
-<p align="center"><sub>🔒 Private and running in production: a self-hosted WhatsApp AI agent, a 24/7 AI voice receptionist and a brief-to-video ad generator. <a href="https://sergiomarquez.dev/en/#projects-title">More on my portfolio</a>.</sub></p>
 
 <h2 align="center">🌱 My Skills</h2>
 
