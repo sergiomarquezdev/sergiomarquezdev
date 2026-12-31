@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sergio M&#225;rquez&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 51, Total Commits  (last year) : 6265, Total PRs: 153</desc>
+        <desc id="descId">Total Stars Earned: 51, Total Commits  (last year) : 6273, Total PRs: 159</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 101.16304928652384;
+        stroke-dashoffset: 100.56173960606448;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >153</text>
+      >159</text>
     </g>
   </g>
     </svg>
